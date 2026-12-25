@@ -42,7 +42,3 @@ The interface is designed to adapt to the selected theme while maintaining reada
 ## Project Status
 
 Alejandría is currently in active development. Features and visual elements may change as the project progresses.
-
-## Repository Visibility
-
-The repository is currently private during the initial development of the app.
