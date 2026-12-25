@@ -1,44 +1,88 @@
+# Alejandría — Digital Reading & Library App
 
-# Alejandría
+![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat&logo=android&logoColor=white)
+![Status](https://img.shields.io/badge/Status-In%20Development-0078D7?style=flat)
+![Format](https://img.shields.io/badge/Format-EPUB-8A2BE2?style=flat)
+![Themes](https://img.shields.io/badge/Themes-Customizable-FF69B4?style=flat)
 
-Alejandría is a reading and digital library management app for Android, inspired by the visual design of Windows Phone and Nokia Lumia devices.
+**A personal digital library and reading app inspired by the Windows Phone and Nokia Lumia aesthetic.**
 
-The project aims to combine a comfortable reading experience with a personal library that users can organize and customize to their liking.
+Alejandría brings together a comfortable reading experience and a customizable library where you can organize your books, write reviews, and make the interface feel like your own.
+
+---
+
+## Table of Contents
+
+- [Current Features](#current-features)
+- [Design & Customization](#design--customization)
+- [Roadmap](#roadmap)
+- [About the Project](#about-the-project)
+
+---
 
 ## Current Features
 
-- EPUB reader.
-- Visual library with book covers.
-- Book organization through collections.
-- Favorites section.
-- Search for books in the library.
-- Individual reviews displayed directly below each book's card.
-- Customizable accent colors.
-- Backgrounds and gradients.
-- Light, dark, and AMOLED themes.
-- Windows Phone-inspired interface.
+| Feature | Description |
+| :--- | :--- |
+| EPUB Reader | Read your EPUB books within the app. |
+| Visual Library | Browse your books through their covers. |
+| Collections | Organize books into personal collections. |
+| Favorites | Keep your favorite books in one place. |
+| Library Search | Find books in your library. |
+| Book Reviews | Display individual reviews directly below each book's card. |
+| Accent Colors | Customize the interface with your preferred accent color. |
+| Backgrounds | Personalize the interface with backgrounds and gradients. |
+| Themes | Choose between Light, Dark, and AMOLED modes. |
+| Interface | Enjoy a Windows Phone-inspired design. |
 
-## Design and Customization
+---
 
-Alejandría draws inspiration from the visual identity of Windows Phone, using accent colors, typography, content blocks, and transitions between sections.
+## Design & Customization
 
-The interface is designed to adapt to the selected theme while maintaining readability, especially when displaying book covers, backgrounds, characters, and reviews.
+Alejandría takes inspiration from the visual identity of Windows Phone, particularly its use of typography, accent colors, content blocks, and transitions between sections.
 
-## Planned Features
+The interface is designed to adapt to your selected theme while keeping everything readable, even when combining book covers, backgrounds, text, and reviews.
 
-### Reading
+The goal is to give your library a distinct personality without compromising the reading experience.
 
-- [ ] Add support for PDF files.
-- [ ] Allow users to search for words and phrases within books.
-- [ ] Add more reader customization options.
+---
+
+## Roadmap
+
+### Reading Experience
+
+- [x] EPUB reader
+- [ ] PDF support
+- [ ] Search for words and phrases within books
+- [ ] Additional reader customization options
 
 ### Library Management
 
-- [ ] Allow users to delete books from the library.
-- [ ] Allow users to delete collections without removing the books they contain.
-- [ ] Add more options for managing and organizing books.
+- [x] Visual library
+- [x] Collections
+- [x] Favorites
+- [x] Individual book reviews
+- [ ] Delete books from the library
+- [ ] Delete collections without removing their books
+- [ ] More book organization and management options
 
+### Interface & Personalization
 
-## Project Status
+- [x] Windows Phone-inspired interface
+- [x] Customizable accent colors
+- [x] Backgrounds and gradients
+- [x] Light, Dark, and AMOLED themes
 
-Alejandría is currently in active development. Features and visual elements may change as the project progresses.
+---
+
+## About the Project
+
+After seeing how warmly the project was received, I spent most of today working hard to bring you a usable version of the app. There are still a few things missing, but I hope to finish them as soon as possible.
+
+Alejandría was born out of my love for reading and the Windows Phone aesthetic. I've put a lot of time and effort into bringing it to life, and honestly, it's pretty lovely to see one of my ideas finally make it beyond the pages of my notebooks.
+
+I hope you enjoy using it as much as I've enjoyed making it! :)
+
+---
+
+*Alejandría is currently in active development. Features and visual elements may change as the project progresses.*
