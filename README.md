@@ -1,88 +1,81 @@
 # Alejandría — Digital Reading & Library App
 
-![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat&logo=android&logoColor=white)
-![Status](https://img.shields.io/badge/Status-In%20Development-0078D7?style=flat)
-![Format](https://img.shields.io/badge/Format-EPUB-8A2BE2?style=flat)
+![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=flat&logo=android&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Released-2EA44F?style=flat)
+![Formats](https://img.shields.io/badge/Formats-EPUB%20%7C%20PDF%20%7C%20CBR%20%7C%20CBZ-8A2BE2?style=flat)
 ![Themes](https://img.shields.io/badge/Themes-Customizable-FF69B4?style=flat)
 
 **A personal digital library and reading app inspired by the Windows Phone and Nokia Lumia aesthetic.**
 
-Alejandría brings together a comfortable reading experience and a customizable library where you can organize your books, write reviews, and make the interface feel like your own.
+Alejandría brings together a comfortable reading experience for books, comics, and manga with a customizable library where you can organize your collection, write reviews, and make the interface feel like your own. Available in English and Spanish.
 
 ---
 
-## Table of Contents
+## Tabla de contenidos
 
-- [Current Features](#current-features)
-- [Design & Customization](#design--customization)
-- [Roadmap](#roadmap)
-- [About the Project](#about-the-project)
+- [Características](#features)
+- [Diseño y personalización](#design--customization)
+- [Novedades](#whats-new)
+- [Construyendo desde la fuente](#building-from-source)
+- [Cerca del proyecto](#about-the-project)
 
 ---
 
-## Current Features
+## Características
 
-| Feature | Description |
+### Lectura
+
+| Característica | Descripción |
 | :--- | :--- |
-| EPUB Reader | Read your EPUB books within the app. |
-| Visual Library | Browse your books through their covers. |
-| Collections | Organize books into personal collections. |
-| Favorites | Keep your favorite books in one place. |
-| Library Search | Find books in your library. |
-| Book Reviews | Display individual reviews directly below each book's card. |
-| Accent Colors | Customize the interface with your preferred accent color. |
-| Backgrounds | Personalize the interface with backgrounds and gradients. |
-| Themes | Choose between Light, Dark, and AMOLED modes. |
-| Interface | Enjoy a Windows Phone-inspired design. |
+| Lector EPUB y PDF | Lee tus libros dentro de la aplicación. |
+| Cómics y manga | Abra archivos CBR y CBZ, o lea cual PDF como clásico o manga. |
+| Narrador | Escuela EPUB y PDF (vista del libro) en inglés (EE. UU., Reino Unido) o español (América Latina, España). |
+| Marcadores | Marca las páginas y enciéntrelas en la barra de progreso, en la descripción general de la página y en "Más". |
+| Aspectos destruidos y notas | Resalte pases y agregue sus propios comentarios. |
+| Descripción general de la paz | Toque "página X de Y" para ver todas las páginas a la vez. |
+| Búsqueda de texto | Encuentro palabras y frases dentro de tus libros. |
+| Pantalla completa | Lee sin distracciones, con una barra de progreso o flores que pueden cultivar. |
+
+### Biblioteca
+
+| Característica | Descripción |
+| :--- | :--- |
+| Biblioteca visual | Explora tus libros a viajes de sus portadas. |
+| Serie | Agrupa los libros, cómicas o manga de una saga y léelos uno tras otro. |
+| Colecciones y favoritos | Organiza tus libros a tu manera. |
+| Leer ahora y leer antes | Vuelve a tus horas lecturas. |
+| Detalles del libro | Edite el té, el autor, la portada y la sinopsis, o búsquelos en línea. |
+| Calificaciones y reservas | Califica tus libros y escribe tus propias reseñas. |
+| Libros ocultos | Mantenga los libros privados detrás de una contraseña. |
+| Copia de seguridad y restauración | Guarde toda su biblioteca en un archivo .zip. |
+| Gestión | Eliminar libros o colecciones, restablezca el progreso de lectura o borre la biblioteca. |
 
 ---
 
-## Design & Customization
+## Diseño y personalización
 
-Alejandría takes inspiration from the visual identity of Windows Phone, particularly its use of typography, accent colors, content blocks, and transitions between sections.
+Alejandria se inspira en la identidad visual de Windows Phone, particularmente en su uso de tipografía, colores de acento, bloques de contenido y transiciones entre secciones.
 
-The interface is designed to adapt to your selected theme while keeping everything readable, even when combining book covers, backgrounds, text, and reviews.
+- **Temas:** Oscuro (predeterminado), Claro, AMOLED y Sistema.
+- **Colores decorativos:** Carmesí por defecto, más 20 ajustes preestables y un selector de color personalizado.
+- **Antecedentes:** El fondo predeterminado, la portada de tu último libro o tu propiedad foto.
+- **Diseño:** Retrato y paisaje, en teléfonos y tabletas, con tamaño de interfaz ajustable.
+- **Modo de encuentro:** Para dispositivos más antiguos o más lentos.
 
-The goal is to give your library a distinct personality without compromising the reading experience.
-
----
-
-## Roadmap
-
-### Reading Experience
-
-- [x] EPUB reader
-- [ ] PDF support
-- [ ] Search for words and phrases within books
-- [ ] Additional reader customization options
-
-### Library Management
-
-- [x] Visual library
-- [x] Collections
-- [x] Favorites
-- [x] Individual book reviews
-- [ ] Delete books from the library
-- [ ] Delete collections without removing their books
-- [ ] More book organization and management options
-
-### Interface & Personalization
-
-- [x] Windows Phone-inspired interface
-- [x] Customizable accent colors
-- [x] Backgrounds and gradients
-- [x] Light, Dark, and AMOLED themes
+El objetivo es darle a su biblioteca una personalidad distinta sin comprometer la experiencia de lectura.
 
 ---
 
-## About the Project
+## Novedades
 
-After seeing how warmly the project was received, I spent most of today working hard to bring you a usable version of the app. There are still a few things missing, but I hope to finish them as soon as possible.
-
-Alejandría was born out of my love for reading and the Windows Phone aesthetic. I've put a lot of time and effort into bringing it to life, and honestly, it's pretty lovely to see one of my ideas finally make it beyond the pages of my notebooks.
-
-I hope you enjoy using it as much as I've enjoyed making it! :)
+Ver el [registro de cambios](REGISTRO DE CAMBIOS.md) por todo lo que fue acompañado, renovado y arreglado.
 
 ---
 
-*Alejandría is currently in active development. Features and visual elements may change as the project progresses.*
+## Cerca del proyecto
+
+Alejandria nación de mi amor por la lectura y la estética de Windows Phone. Él dedicó mucho tiempo y fueerzo a darle vida y, sinceramente, es muy bonito ver que una de mis ideas finalmente llega más allá de las páginas de mis cuadros.
+
+Despuestas de ver lo bien recibido que fue el proyecto, seguido trabajando en él y ahora ha pasado de ser una versión inicial a una aplicación de lectura totalmente utilizable.
+
+¡Espero que disfrutes usandolo tanto como yo disfruté haciendolo! :)
