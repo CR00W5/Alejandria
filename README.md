@@ -11,71 +11,83 @@ Alejandría brings together a comfortable reading experience for books, comics, 
 
 ---
 
-## Tabla de contenidos
+## Table of Contents
 
-- [Características](#features)
-- [Diseño y personalización](#design--customization)
-- [Novedades](#whats-new)
-- [Construyendo desde la fuente](#building-from-source)
-- [Cerca del proyecto](#about-the-project)
+- [Features](#features)
+- [Design & Customization](#design--customization)
+- [What's New](#whats-new)
+- [Building from Source](#building-from-source)
+- [About the Project](#about-the-project)
 
 ---
 
-## Características
+## Features
 
-### Lectura
+### Reading
 
-| Característica | Descripción |
+| Feature | Description |
 | :--- | :--- |
-| Lector EPUB y PDF | Lee tus libros dentro de la aplicación. |
-| Cómics y manga | Abra archivos CBR y CBZ, o lea cual PDF como clásico o manga. |
-| Narrador | Escuela EPUB y PDF (vista del libro) en inglés (EE. UU., Reino Unido) o español (América Latina, España). |
-| Marcadores | Marca las páginas y enciéntrelas en la barra de progreso, en la descripción general de la página y en "Más". |
-| Aspectos destruidos y notas | Resalte pases y agregue sus propios comentarios. |
-| Descripción general de la paz | Toque "página X de Y" para ver todas las páginas a la vez. |
-| Búsqueda de texto | Encuentro palabras y frases dentro de tus libros. |
-| Pantalla completa | Lee sin distracciones, con una barra de progreso o flores que pueden cultivar. |
+| EPUB & PDF Reader | Read your books within the app. |
+| Comics & Manga | Open CBR and CBZ files, or read any PDF as a comic or manga. |
+| Narrator | Listen to EPUBs and PDFs (book view) in English (US, UK) or Spanish (Latin America, Spain). |
+| Bookmarks | Mark pages and find them on the progress bar, in the page overview, and under "More". |
+| Highlights & Notes | Highlight passages and add your own comments. |
+| Page Overview | Tap "page X of Y" to see every page at once. |
+| Text Search | Find words and phrases within your books. |
+| Full Screen | Read without distractions, with a progress bar or arrows that you can hide. |
 
-### Biblioteca
+### Library
 
-| Característica | Descripción |
+| Feature | Description |
 | :--- | :--- |
-| Biblioteca visual | Explora tus libros a viajes de sus portadas. |
-| Serie | Agrupa los libros, cómicas o manga de una saga y léelos uno tras otro. |
-| Colecciones y favoritos | Organiza tus libros a tu manera. |
-| Leer ahora y leer antes | Vuelve a tus horas lecturas. |
-| Detalles del libro | Edite el té, el autor, la portada y la sinopsis, o búsquelos en línea. |
-| Calificaciones y reservas | Califica tus libros y escribe tus propias reseñas. |
-| Libros ocultos | Mantenga los libros privados detrás de una contraseña. |
-| Copia de seguridad y restauración | Guarde toda su biblioteca en un archivo .zip. |
-| Gestión | Eliminar libros o colecciones, restablezca el progreso de lectura o borre la biblioteca. |
+| Visual Library | Browse your books through their covers. |
+| Series | Group a saga's books, comics, or manga and read them one after another. |
+| Collections & Favorites | Organize your books your way. |
+| Reading Now & Read Before | Jump back into your latest reads. |
+| Book Details | Edit title, author, cover, and synopsis, or search for them online. |
+| Ratings & Reviews | Rate your books and write your own reviews. |
+| Hidden Books | Keep books private behind a password. |
+| Backup & Restore | Save your whole library to a .zip file. |
+| Management | Delete books or collections, reset reading progress, or clear the library. |
 
 ---
 
-## Diseño y personalización
+## Design & Customization
 
-Alejandria se inspira en la identidad visual de Windows Phone, particularmente en su uso de tipografía, colores de acento, bloques de contenido y transiciones entre secciones.
+Alejandría takes inspiration from the visual identity of Windows Phone, particularly its use of typography, accent colors, content blocks, and transitions between sections.
 
-- **Temas:** Oscuro (predeterminado), Claro, AMOLED y Sistema.
-- **Colores decorativos:** Carmesí por defecto, más 20 ajustes preestables y un selector de color personalizado.
-- **Antecedentes:** El fondo predeterminado, la portada de tu último libro o tu propiedad foto.
-- **Diseño:** Retrato y paisaje, en teléfonos y tabletas, con tamaño de interfaz ajustable.
-- **Modo de encuentro:** Para dispositivos más antiguos o más lentos.
+- **Themes:** Dark (default), Light, AMOLED, and System.
+- **Accent colors:** Crimson by default, plus 20 presets and a custom color picker.
+- **Backgrounds:** The default background, your last book's cover, or your own photo.
+- **Layout:** Portrait and landscape, on phones and tablets, with adjustable interface size.
+- **Performance mode:** For older or slower devices.
 
-El objetivo es darle a su biblioteca una personalidad distinta sin comprometer la experiencia de lectura.
-
----
-
-## Novedades
-
-Ver el [registro de cambios](REGISTRO DE CAMBIOS.md) por todo lo que fue acompañado, renovado y arreglado.
+The goal is to give your library a distinct personality without compromising the reading experience.
 
 ---
 
-## Cerca del proyecto
+## What's New
 
-Alejandria nación de mi amor por la lectura y la estética de Windows Phone. Él dedicó mucho tiempo y fueerzo a darle vida y, sinceramente, es muy bonito ver que una de mis ideas finalmente llega más allá de las páginas de mis cuadros.
+See the [changelog](CHANGELOG.md) for everything that was added, renewed, and fixed.
 
-Despuestas de ver lo bien recibido que fue el proyecto, seguido trabajando en él y ahora ha pasado de ser una versión inicial a una aplicación de lectura totalmente utilizable.
+---
 
-¡Espero que disfrutes usandolo tanto como yo disfruté haciendolo! :)
+## Building from Source
+
+Built with Kotlin, Jetpack Compose, and Readium.
+
+1. Download the project and open the `Alejandria` folder in Android Studio (*File > Open*).
+2. Wait for Gradle to sync (internet required).
+3. Connect your phone with USB debugging enabled and press *Run*.
+
+For smoother performance, switch the build variant of `app` from `debug` to `release` in *View > Tool Windows > Build Variants*. Update over the existing app instead of uninstalling it, so you keep your library and notes.
+
+---
+
+## About the Project
+
+Alejandría was born out of my love for reading and the Windows Phone aesthetic. I've put a lot of time and effort into bringing it to life, and honestly, it's pretty lovely to see one of my ideas finally make it beyond the pages of my notebooks.
+
+After seeing how warmly the project was received, I kept working on it, and it has now grown from an early version into a fully usable reading app.
+
+I hope you enjoy using it as much as I've enjoyed making it! :)
