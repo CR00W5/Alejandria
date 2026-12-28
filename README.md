@@ -72,18 +72,6 @@ See the [changelog](CHANGELOG.md) for everything that was added, renewed, and fi
 
 ---
 
-## Building from Source
-
-Built with Kotlin, Jetpack Compose, and Readium.
-
-1. Download the project and open the `Alejandria` folder in Android Studio (*File > Open*).
-2. Wait for Gradle to sync (internet required).
-3. Connect your phone with USB debugging enabled and press *Run*.
-
-For smoother performance, switch the build variant of `app` from `debug` to `release` in *View > Tool Windows > Build Variants*. Update over the existing app instead of uninstalling it, so you keep your library and notes.
-
----
-
 ## About the Project
 
 Alejandría was born out of my love for reading and the Windows Phone aesthetic. I've put a lot of time and effort into bringing it to life, and honestly, it's pretty lovely to see one of my ideas finally make it beyond the pages of my notebooks.
